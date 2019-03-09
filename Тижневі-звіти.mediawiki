@@ -1,0 +1,17 @@
+===Тижневий звіт №1===
+#Опрацювання списку доступних api з різних джерел (https://github.com/toddmotto/public-apis, https://apilist.fun, https://any-api.com)
+#Робота над ідеєю про опис процесу замерзання озер та попередження про це.
+#Розбір погодніх api.
+===Тижневий звіт №2===
+#Відкидання ідеї про опис процесу замерзання озер через складність опису процесу терморегуляції в озері.
+#Повторна робота з дослідження списку доступних api.
+#Робота над ідеєю створення індивідуального словника для вивчення англійської мови.
+#Прочитання статей про вивчення іноземних мов. (https://www.bbc.com/news/world-44569277, https://wordcounter.io/blog/how-many-words-does-the-average-person-know/, https://www.lingholic.com/how-many-words-do-i-need-to-know/, https://www.lingholic.com/how-many-words-do-i-need-to-know-the-955-rule-in-language-learning-part-2/).
+#Проходження тесту на мій словниковий запас (https://my.vocabularysize.com/select/test).
+#Дослідження роботи з ''Oxford Dictionaries API''.
+
+Проблеми:
+* неотримання research access в ''Oxford Dictionaries API'' (заявка надіслана, але поки що користуюся безкоштовним доступом) (якщо research access не буде надано, то потрібно буде шукати інший сервіс)
+
+===Тижневий звіт №3===
+===Тижневий звіт №4===
